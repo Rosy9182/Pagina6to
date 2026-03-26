@@ -1,0 +1,84 @@
+
+body{
+        background: url("../imagen/romantica.jpg") ;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+
+
+}
+div{
+
+    width: 50%;
+    background: #47e94166;
+    margin: 25px;
+    padding: 15px;
+    border: 5px solid #5917af66;
+
+
+}
+h1{
+
+    color: rgb(99, 12, 12); 
+    text-align: center;
+    font-size: 55px;
+    font-family: "Arial";
+
+}
+h2{
+
+    color: rgb(15, 77, 51); 
+    text-align: left;
+    font-size: 55px;
+    font-family: "Arial";
+    
+}
+h3{
+
+    color: rgb(20, 6, 97); 
+    text-align: left;
+    font-size: 55px;
+    font-family: "Arial";
+
+}
+p{
+
+    color:rgb(19, 19, 19);
+    text-align: justify;
+    font-size: 18px;
+    font-family: "Arial";
+    
+}
+img{
+
+    width: 350px;
+    height: 250px;
+    margin: 25px;
+    align-items: center;
+    border-radius: 50px;
+    border: 15px solid rgb(39, 19, 214);
+
+}
+a{
+   font-size: 30px;
+   text-decoration: none;
+   margin: 20px;
+   background: rgb(241, 11, 211);
+   padding: 15px;
+   display:inline-block;
+   color: #450bcc66
+   
+}
+a:hover{
+    box-shadow: 4px 4px 4px #052fe9f3 ;
+    background: rgb(243, 220, 11);
+    color: #23d80bf3;
+
+}
+a:active{
+
+    box-shadow: none;
+    background: rgb(248, 27, 237);
+    color: black;
+
+}

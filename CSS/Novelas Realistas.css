@@ -1,0 +1,84 @@
+
+body{
+        background: url("../imagen/reales.jpg") ;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+
+
+}
+div{
+
+    width: 50%;
+    background: #fc0d0d;
+    margin: 25px;
+    padding: 15px;
+    border: 5px solid #e97b3bea;
+
+
+}
+h1{
+
+    color: rgb(20, 143, 173); 
+    text-align: center;
+    font-size: 55px;
+    font-family: "Arial";
+
+}
+h2{
+
+    color: rgb(207, 12, 12); 
+    text-align: left;
+    font-size: 55px;
+    font-family: "Arial";
+    
+}
+h3{
+
+    color: rgb(20, 211, 46); 
+    text-align: left;
+    font-size: 55px;
+    font-family: "Arial";
+
+}
+p{
+
+    color:rgb(15, 27, 21);
+    text-align: justify;
+    font-size: 18px;
+    font-family: "Arial";
+    
+}
+img{
+
+    width: 350px;
+    height: 245px;
+    margin: 35px;
+    align-items: center;
+    border-radius: 50px;
+    border: 15px solid rgb(17, 8, 99);
+
+}
+a{
+   font-size: 30px;
+   text-decoration: none;
+   margin: 20px;
+   background: rgb(42, 217, 248);
+   padding: 15px;
+   display:inline-block;
+   color: #450bcc66
+   
+}
+a:hover{
+    box-shadow: 4px 4px 4px #f327e2f3 ;
+    background: rgb(48, 231, 31);
+    color: #900eb8f3;
+
+}
+a:active{
+
+    box-shadow: none;
+    background: rgb(4, 0, 255);
+    color: black;
+
+}
